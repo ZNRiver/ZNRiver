@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" fill="#FFFFFF"/>
+  <text x="600" y="140" text-anchor="middle" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="66" font-weight="700" fill="#141414">Kauã Gabriel</text>
+  <text x="600" y="188" text-anchor="middle" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="26" font-weight="400" fill="#555555">full-stack developer • ZNRiver</text>
+  <text x="600" y="222" text-anchor="middle" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="16" font-weight="400" fill="#999999">web • apis • banco de dados</text>
+  <rect x="560" y="246" width="80" height="5" rx="2.5" fill="#141414"/>
+</svg>
